@@ -1,5 +1,5 @@
-import 'package:flutter/material.dart';
-import 'package:wisata_candi/screens/SignInScreen.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:wisata_candi/screens/signInScreen.dart';
 import 'package:wisata_candi/data/candi_data.dart';
 import 'package:wisata_candi/screens/SignUpScreen.dart';
 import 'package:wisata_candi/screens/detail_screen.dart';
@@ -19,6 +19,7 @@ class MainApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Wisata Candi',
+      debugShowCheckedModeBanner: false,
       theme: ThemeData(
         appBarTheme: const AppBarTheme(
           iconTheme: IconThemeData(color: Colors.deepPurple),
@@ -36,7 +37,7 @@ class MainApp extends StatelessWidget {
       // home: DetailScreen(candi: candiList[0],),
       // home: ProfileScreen(),
       // home: SignInScreen()
-      // home: SignUpScreen()
+      // home: SignUpScreen(),
       // home: SearchScreen()
       // home: const HomeScreen(),
       home: MainScreen(),
@@ -52,7 +53,7 @@ class MainApp extends StatelessWidget {
 
 
 class MainScreen extends StatefulWidget {
-  const new({super.key});
+  const MainScreen({super.key});
 
   @override
   State<MainScreen> createState() => _MainScreenState();
