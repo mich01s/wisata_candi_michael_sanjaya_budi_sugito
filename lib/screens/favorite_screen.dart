@@ -44,7 +44,7 @@ class _FavoriteScreenState extends State<FavoriteScreen> {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      // appBar: AppBar(title: const Text('Candi Favorit')),
+      appBar: AppBar(title: const Text('Candi Favorit')),
       body: favoriteList.isEmpty
           ? const Center(
               child: Column(
